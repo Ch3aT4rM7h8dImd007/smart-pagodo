@@ -90,7 +90,7 @@ pip3 install requests --break-system-packages
 ### Step 2: Clone Repository
 
 ```bash
-git clone [https://github.com/yourusername/smart-pagodo.git](https://github.com/yourusername/smart-pagodo.git)
+git clone https://github.com/Ch3aT4rM7h8dImd007/smart-pagodo.git
 cd smart-pagodo
 ```
 
@@ -193,7 +193,7 @@ socks5://192.168.1.3:1080
 socks5://144.24.111.128:1088
 
 # Authenticated Proxies
-[http://username:password@proxy.example.com:8080](http://username:password@proxy.example.com:8080)
+[http://Ch3aT4rM7h8dImd007:password@proxy.example.com:8080](http://Ch3aT4rM7h8dImd007:password@proxy.example.com:8080)
 ```
 
 ---
