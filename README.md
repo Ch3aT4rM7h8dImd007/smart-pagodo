@@ -31,7 +31,7 @@
 
 ```bash
 # Clone the repository
-git clone [https://github.com/yourusername/smart-pagodo.git](https://github.com/yourusername/smart-pagodo.git)
+git clone https://github.com/yourusername/smart-pagodo.git
 cd smart-pagodo
 
 # Make executable
@@ -650,7 +650,7 @@ python3 smart_pagodo.py example.com --no-proxy
 
 ```bash
 # Solution 1: Install manually
-git clone [https://github.com/opsdisk/pagodo.git](https://github.com/opsdisk/pagodo.git) /tmp/pagodo
+git clone https://github.com/opsdisk/pagodo.git /tmp/pagodo
 cd /tmp/pagodo
 pip3 install -r requirements.txt
 sudo ln -sf /tmp/pagodo/pagodo.py /usr/local/bin/pagodo
@@ -848,7 +848,7 @@ $ python3 smart_pagodo.py example.com
    📝 Dork: inurl:/wp-admin site:example.com
    ▶️ Running...
 ──────────────────────────────────────────────────────────────────────
-   📤 Requesting URL: [https://www.google.com/search?q=inurl%3A%2Fwp-admin+site%3Aexample.com](https://www.google.com/search?q=inurl%3A%2Fwp-admin+site%3Aexample.com)
+   📤 Requesting URL: https://www.google.com/search?q=inurl%3A%2Fwp-admin+site%3Aexample.com
    ✅ Google responded successfully (200)
    🟢 [https://example.com/wp-admin](https://example.com/wp-admin)
    🟢 [https://example.com/wp-admin/index.php](https://example.com/wp-admin/index.php)
@@ -861,7 +861,7 @@ $ python3 smart_pagodo.py example.com
    📝 Dork: inurl:/wp-login.php site:example.com
    ▶️ Running...
 ──────────────────────────────────────────────────────────────────────
-   📤 Requesting URL: [https://www.google.com/search?q=inurl%3A%2Fwp-login.php+site%3Aexample.com](https://www.google.com/search?q=inurl%3A%2Fwp-login.php+site%3Aexample.com)
+   📤 Requesting URL: https://www.google.com/search?q=inurl%3A%2Fwp-login.php+site%3Aexample.com
    ⛔ BLOCKED! (Block #1)
    🔄 Removing failed proxy
    🔄 Waiting 60s before retry...
