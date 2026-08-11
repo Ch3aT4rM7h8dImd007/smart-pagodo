@@ -31,7 +31,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/smart-pagodo.git
+git clone https://github.com/Ch3aT4rM7h8dImd007/smart-pagodo.git
 cd smart-pagodo
 
 # Make executable
